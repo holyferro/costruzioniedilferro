@@ -62,7 +62,15 @@ const eslintConfig = defineConfig([
   // prettier LAST
   prettier,
 
-  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts", "_design/**", "public/**"]),
+  globalIgnores([
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+    "_design/**",
+    "public/**",
+    "astro/**",
+  ]),
 ]);
 
 export default eslintConfig;
