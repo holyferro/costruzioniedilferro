@@ -19,3 +19,23 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
+
+  # Versione Astro (cartella astro/): parte solo quando esiste astro/package.json.
+  check-astro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        if: hashFiles('astro/package.json') != ''
+        with:
+          version: 12.3.4
+      - uses: actions/setup-node@v4
+        if: hashFiles('astro/package.json') != ''
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: astro/pnpm-lock.yaml
+      - if: hashFiles('astro/package.json') != ''
+        run: pnpm --dir astro install --frozen-lockfile
+      - if: hashFiles('astro/package.json') != ''
+        run: pnpm --dir astro check

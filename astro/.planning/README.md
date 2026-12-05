@@ -26,7 +26,7 @@ Copia 1:1 del sito Next in `astro/`, statica, senza Sanity. Decisione e motivi: 
 | #   | Ticket                                        | Dipende da    | Stato    |
 | --- | --------------------------------------------- | ------------- | -------- |
 | 001 | Misura di partenza Lighthouse                 | –             | da fare  |
-| 002 | Ritocchi config radice (merge utente)         | –             | da fare  |
+| 002 | Ritocchi config radice (merge utente)         | –             | fatto (in attesa di merge utente) |
 | 003 | Scheletro Astro                               | 002           | da fare  |
 | 004 | Dati statici, font, immagini, token           | 003           | da fare  |
 | 005 | Export Sanity e Content Collections           | 003           | da fare  |
